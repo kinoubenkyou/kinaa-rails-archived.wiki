@@ -18,27 +18,17 @@
 - name
   - string
 
-# User In Organization
+# Organization User Link
 
-- (which user joins which organization)
 - Organization ref
 - User ref
-- permissions
 - status
   - choice
     - joined
-    - requested (user requested, waiting for organization to accept)
-    - invited (organization invited, waiting for user to accept)
+    - applied (user applied, waiting for organization to accept or deny)
+    - invited (organization invited, waiting for user to accept or deny)
 
-# User In Organization - Permission
-
-- (which user has which permission in which organization)
-- User In Organization ref
-- permission
-  - choice
-    - <from all features' permissions>
-
-# Permission Group
+# Role
 
 - Organization ref
 - code
@@ -46,17 +36,18 @@
   - unique
 - name
   - string
-
-# Permission Group - Permission
-
-- (which permission group has which permission)
-- Permission Group ref
 - permission
   - choice
     - <from all features' permissions>
 
-# Permission Group - User
+# Role User Link
 
-- (which user added to which permission group)
-- Permission Group ref
+- Role ref
 - User ref
+
+# Role Permission
+
+- Role ref
+- permission
+  - choice
+    - <from all features' permissions>
