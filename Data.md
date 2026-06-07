@@ -7,6 +7,8 @@
   - string
 - password
   - string
+- is_verified
+  - boolean
 
 # Organization
 
