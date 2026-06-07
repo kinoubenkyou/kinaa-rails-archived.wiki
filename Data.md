@@ -36,9 +36,6 @@
   - unique
 - name
   - string
-- permission
-  - choice
-    - <from all features' permissions>
 
 # Role User Link
 
