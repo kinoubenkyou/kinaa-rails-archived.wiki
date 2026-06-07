@@ -48,3 +48,23 @@
 - List
 - Accept invitation
 - Deny invitation
+
+# Role
+
+- Create
+- List
+- Show
+- Update
+- Delete
+
+# Role User
+
+- List
+- Create
+- Delete
+
+# Role Permission
+
+- List
+- Create
+- Delete
