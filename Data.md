@@ -24,7 +24,7 @@
 - User ref
 - status
   - choice
-    - joined
+    - linked
     - applied (user applied, waiting for organization to accept or deny)
     - invited (organization invited, waiting for user to accept or deny)
 
