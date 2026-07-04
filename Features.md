@@ -19,22 +19,6 @@
 - Update
 - Switch
 
-# Organization (by User)
-
-- Unlinked
-  - List
-  - Apply
-- Applied
-  - List
-  - Cancel
-- Invited
-  - List
-  - Accept
-  - Deny
-- Linked
-  - List
-  - Remove
-
 # User (by Organization)
 
 - Unlinked
@@ -44,6 +28,22 @@
   - List
   - Cancel
 - Applied
+  - List
+  - Accept
+  - Deny
+- Linked
+  - List
+  - Remove
+
+# Organization (by User)
+
+- Unlinked
+  - List
+  - Apply
+- Applied
+  - List
+  - Cancel
+- Invited
   - List
   - Accept
   - Deny
