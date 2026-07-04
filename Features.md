@@ -1,7 +1,6 @@
 # User
 
 - [Sign up](https://github.com/kinoubenkyou/kinaa-rails/wiki/Current-User-%E2%80%90-Sign-up)
-- List
 - Show
 - Update
 - Update email
@@ -9,10 +8,13 @@
 - Reset password
 - Sign in
 - Sign out
+- Permission
+  - List
+  - Add
+  - Remove
 
 # Organization
 
-- List
 - Show
 - Update
 - Switch
@@ -56,15 +58,11 @@
 - Show
 - Update
 - Delete
-
-# Role User
-
-- List
-- Create
-- Delete
-
-# Role Permission
-
-- List
-- Create
-- Delete
+- User
+  - List
+  - Add
+  - Remove
+- Permission
+  - List
+  - Add
+  - Remove
