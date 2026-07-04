@@ -23,7 +23,7 @@
 - Organization ref
 - User ref
 - status
-  - choice
+  - choice string
     - linked
     - applied (user applied, waiting for organization to accept or deny)
     - invited (organization invited, waiting for user to accept or deny)
@@ -46,5 +46,5 @@
 
 - Role ref
 - permission
-  - choice
+  - choice string
     - <from all features' permissions>
