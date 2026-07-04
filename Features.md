@@ -1,4 +1,4 @@
-# User
+# User (current)
 
 - [Sign up](https://github.com/kinoubenkyou/kinaa-rails/wiki/Current-User-%E2%80%90-Sign-up)
 - Show
@@ -8,48 +8,48 @@
 - Reset password
 - Sign in
 - Sign out
-- Permission
+- Role
   - List
   - Add
   - Remove
 
-# Organization
+# Organization (current)
 
 - Show
 - Update
 - Switch
 
-# Linked User
+# Organization (by User)
 
-- List
-- Remove
+- Unlinked
+  - List
+  - Apply
+- Applied
+  - List
+  - Cancel
+- Invited
+  - List
+  - Accept
+  - Deny
+- Linked
+  - List
+  - Remove
 
-# Invited User
+# User (by Organization)
 
-- List
-- Cancel invitation
-
-# Applying User
-
-- List
-- Accept application
-- Deny application
-
-# Linked Organization
-
-- List
-- Leave
-
-# Applied Organization
-
-- List
-- Cancel
-
-# Inviting Organization
-
-- List
-- Accept invitation
-- Deny invitation
+- Unlinked
+  - List
+  - Invite
+- Invited
+  - List
+  - Cancel
+- Applied
+  - List
+  - Accept
+  - Deny
+- Linked
+  - List
+  - Remove
 
 # Role
 
