@@ -64,7 +64,6 @@
 # Role (by User)
 
 - List
-- Add
 - Remove
 
 # Permission (by Role)
