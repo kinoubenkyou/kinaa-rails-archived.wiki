@@ -8,10 +8,6 @@
 - Reset password
 - Sign in
 - Sign out
-- Role
-  - List
-  - Add
-  - Remove
 
 # Organization (current)
 
@@ -58,11 +54,21 @@
 - Show
 - Update
 - Delete
-- User
-  - List
-  - Add
-  - Remove
-- Permission
-  - List
-  - Add
-  - Remove
+
+# User (by Role)
+
+- List
+- Add
+- Remove
+
+# Role (by User)
+
+- List
+- Add
+- Remove
+
+# Permission (by Role)
+
+- List
+- Add
+- Remove
